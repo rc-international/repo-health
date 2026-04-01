@@ -54,7 +54,7 @@ Hermes runs on its own box, not the NanoClaw VPS.
 ### Requirements
 
 - Docker
-- Nous Portal or OpenRouter API key
+- Cerebras API key (optimized for GLM inference)
 - Discord bot token (same bot or separate)
 - Email SMTP credentials for escalations
 - GitHub token with read access to rc-international org
@@ -63,7 +63,7 @@ Hermes runs on its own box, not the NanoClaw VPS.
 
 1. Clone Hermes Agent from nousresearch
 2. Configure messaging: Discord (primary) + Email (escalations)
-3. Configure model backend: Nous Portal or OpenRouter
+3. Configure model backend: Cerebras (GLM-optimized inference)
 4. Set up scheduled tasks:
    - CI poll: every 15 min
    - Dep vuln scan: daily 03:00 CAT
