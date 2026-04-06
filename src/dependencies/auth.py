@@ -24,8 +24,8 @@ def create_access_token(data: dict, expires_delta: timedelta | None = None) -> s
     from zoneinfo import ZoneInfo
 
     timezone = ZoneInfo("UTC")
-from datetime import datetime
-from jose import jwt
+    from datetime import datetime
+    from jose import jwt
 
     to_encode = data.copy()
     if expires_delta:
